@@ -1,8 +1,10 @@
 # Turkey Run — Escape Thanksgiving Dinner
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/1437843430/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/1437843430/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
-A turkey escape game for the [make.fun turkey-run-game-01 bounty](https://make.fun/c/turkey-run-game-01).
+A turkey escape game for the [make.fun turkey-run-game-01 bounty](https://make.fun/bounty/turkey-run-game-01).
 
 Thanksgiving is coming and the farmer wants you for dinner. Run 1000 metres
 from the farmyard, through the barn, into the kitchen, and out to the woods.
@@ -40,4 +42,4 @@ synthesised with WebAudio.
 - `game/src/audio.js` — synthesised gobbles, jumps, pickups and hits
 - `game/src/shots.js` — the staged screenshot scenes (`?shot=start|play|kitchen|end`)
 - `main.ts` — hands `game/` and `screenshots/` in with a dossier
-- `screenshots/` — 4 real renders of the game (title, farmyard, kitchen, caught)
+- `screenshots/` — 4 real renders of the game (title, farmyard, kitchen, escaped)
